@@ -73,8 +73,8 @@
         <p class="eyebrow">Researcher · Xiamen Xianyue Hospital</p>
         <h1>Mohammed A. M.<br><span class="thin">Elhassan</span></h1>
         <p class="hero__tagline">Teaching machines to see at <em>driving speed</em>.</p>
-        <p class="lede">From road scenes to clinical scans to animal behaviour — I build deep-learning
-          models that keep their accuracy under a millisecond budget, wherever the application lands.</p>
+        <p class="lede">I design segmentation models that run in milliseconds, and apply them to road
+          scenes, medical scans and, most recently, animal behaviour.</p>
 
         <div class="hero__actions">
           <a class="btn btn--primary" href="publications.html">Publications <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
@@ -119,30 +119,28 @@
       <div class="section__head">
         <div>
           <span class="section__label"><b>01</b>About</span>
-          <h2>Accuracy is only half the problem</h2>
+          <h2>Biography</h2>
         </div>
       </div>
       <div class="about__grid">
         <div class="prose">
-          <p>I am a researcher at <strong>Xiamen Xianyue Hospital</strong>, where I work on real-time
-             computer vision. My research asks a practical question: how much accuracy can a model
-             keep when it has to run in a few milliseconds? I design architectures that answer it
-             — lightweight attention blocks, multi-scale fusion and frequency-domain guidance — and
-             evaluate them on clinical and road-scene benchmarks.</p>
-          <p>The application changes; the constraint does not. I began with autonomous driving
-             perception — semantic segmentation for road scenes, pavement-crack inspection, vehicle
-             detection from aerial imagery — and moved into medical imaging, where latency decides
-             whether a model can be used at the point of care. My current work applies real-time
-             video models to animal behaviour analysis.</p>
-          <p>I came to computer vision through chemical engineering: a B.Sc. in Chemical Engineering
-             and Technology from the University of Gezira (Sudan, 2012) and an M.Eng. in Chemical
-             Engineering from Xiamen University (2015). I then moved to the School of Informatics at
-             Xiamen University for my Ph.D., followed by a postdoctoral fellowship at Zhejiang Normal
-             University. That training still shapes how I approach network design — the compute
-             budget matters as much as the benchmark score. My work has appeared in <em>IEEE
-             Transactions on Intelligent Transportation Systems</em>, <em>Engineering Applications of
-             Artificial Intelligence</em> and <em>Expert Systems with Applications</em>, and the code
-             for several of my models is open source.</p>
+          <p>I am a researcher at <strong>Xiamen Xianyue Hospital</strong>, working on real-time
+             computer vision. Most of my work is semantic segmentation under a latency budget:
+             designing networks that stay accurate when they only get a few milliseconds per frame.</p>
+          <p>I started with road scenes. DSANet, CSNet and P²AT are lightweight segmentation
+             models from that period, evaluated on Cityscapes and CamVid. I then moved to medical
+             images, where the same latency constraint decides whether a model can be used at all:
+             SFGNet targets lung CT, AAPNet is a more general real-time model for clinical scans,
+             and TSPFusion works on detail–semantic fusion. My current project applies video
+             models to animal behaviour.</p>
+          <p>Before computer vision I trained as a chemical engineer: a B.Sc. at the University of
+             Gezira (2012) and an M.Eng. at Xiamen University (2015). I stayed at Xiamen University
+             for a Ph.D. in the School of Informatics, in the Hybrid Science Lab, then spent a
+             postdoctoral period at Zhejiang Normal University, which I finished in 2025.</p>
+          <p>My papers have appeared in <em>IEEE Transactions on Intelligent Transportation
+             Systems</em>, <em>Engineering Applications of Artificial Intelligence</em> and
+             <em>Expert Systems with Applications</em>, among others. Code for several of the models
+             is on GitHub.</p>
         </div>
         <aside class="affil reveal">
           <h3>Affiliations</h3>
@@ -164,28 +162,27 @@
         <div>
           <span class="section__label"><b>02</b>Research</span>
           <h2>What I work on</h2>
-          <p>Three threads, one question: how fast can perception be without giving up accuracy?</p>
         </div>
       </div>
       <div class="cards">
         <article class="card reveal">
           <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></span>
           <h3>Real-time semantic segmentation</h3>
-          <p>Efficient convolution, attention and pyramid-fusion blocks that keep accuracy while fitting a millisecond latency budget. DSANet, CSNet and P²AT all come out of this line of work.</p>
+          <p>Efficient convolution, attention and pyramid-fusion blocks that fit a segmentation model into a few milliseconds per frame.</p>
           <div class="card__tags"><span>DSANet</span><span>CSNet</span><span>P2AT</span></div>
         </article>
 
         <article class="card reveal">
           <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 8-4-16-3 8H2"/></svg></span>
           <h3>Medical image analysis</h3>
-          <p>Detail–semantic fusion and frequency-domain guidance for lung CT and other clinical imaging — accurate enough to trust, fast enough to run at the point of care.</p>
+          <p>Detail–semantic fusion and frequency-domain guidance for lung CT and other clinical scans.</p>
           <div class="card__tags"><span>SFGNet</span><span>AAPNet</span><span>TSPFusion</span></div>
         </article>
 
         <article class="card reveal">
           <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="13" rx="2.5"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg></span>
           <h3>Animal behaviour analysis</h3>
-          <p>The newest direction: applying real-time video models to detect and classify animal behaviour from recordings, with the same latency-first design as the clinical work.</p>
+          <p>Applying video models to animal behaviour: detecting and classifying behaviour from recordings.</p>
           <div class="card__tags"><span>Video models</span><span>Behaviour</span></div>
         </article>
       </div>
