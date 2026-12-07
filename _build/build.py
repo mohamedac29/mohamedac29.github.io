@@ -27,7 +27,7 @@ SHORT_VENUE = {
 SITE = "https://mohamedac29.github.io"
 NAME = "Mohammed A. M. Elhassan"
 NAME_SHORT = "M. A. M. Elhassan"
-EMAIL = "mohammed.elhassan@example.com"          # TODO: replace with real address
+EMAIL = "mohammedac29@zjnu.edu.cn"
 SCHOLAR = "https://scholar.google.com/citations?user=5C0lOp4AAAAJ&hl=en"
 ORCID = "https://orcid.org/0000-0003-3522-3055"
 GITHUB = "https://github.com/mohamedac29"
@@ -630,9 +630,12 @@ def build_index():
           <p>I am open to collaborations on real-time perception, medical imaging and animal behaviour
              analysis, and happy to share code, data or preprints on request.</p>
         </div>
-        <div class="hero__actions" style="margin:0">
-          <a class="btn btn--primary" href="mailto:{{email}}">{{mail}}Send an email</a>
-          <a class="btn" href="{{scholar}}" target="_blank" rel="noopener">Google Scholar</a>
+        <div class="contact__actions">
+          <div class="hero__actions" style="margin:0">
+            <a class="btn btn--primary" href="mailto:{{email}}">{{mail}}Send an email</a>
+            <a class="btn" href="{{scholar}}" target="_blank" rel="noopener">Google Scholar</a>
+          </div>
+          <p class="contact__mail"><a href="mailto:{{email}}">{{email}}</a></p>
         </div>
       </div>
     </div>

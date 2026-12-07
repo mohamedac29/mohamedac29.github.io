@@ -1348,3 +1348,14 @@ small { font-size: var(--step--1); }
 .post-body blockquote { margin-top: 1.4rem; }
 
 .post-feed { margin-top: 0.9rem; font-size: 0.85rem; }
+
+/* Contact: visible address under the buttons */
+.contact__actions { display: grid; gap: 0.9rem; justify-items: start; }
+.contact__mail { margin: 0; }
+.contact__mail a {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+.contact__mail a:hover { color: var(--accent); text-decoration: underline; }
