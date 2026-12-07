@@ -62,7 +62,7 @@ Your repository still holds the Academic Pages Jekyll template. Replace it:
 3. Commit. Pages redeploys in about a minute at https://mohamedac29.github.io/.
 
 ## Preview locally
-
+ 
 ```bash
 python -m http.server 8000
 # then open http://localhost:8000
