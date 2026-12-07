@@ -1,0 +1,512 @@
+{
+ "10.1109/TITS.2024.3519162": {
+  "title": "CSNet: Cross-Stage Subtraction Network for Real-Time Semantic Segmentation in Autonomous Driving",
+  "abstract": "Learning multi-scale feature representations is essential for dense prediction tasks in autonomous driving. Most existing works are based on U-shaped architectures, where high-resolution representations are progressively recovered by connecting different levels of the decoder with low-resolution representations from the encoder. We observed that rich details from low-level representation and high semantic information from high-level representations are not fully utilized in the cross-stage fusion process. Additionally, current architectures often struggle to extract efficient discriminative feature along object boundaries. To address this issue, we propose CSNet, a generic cross-stage subtraction network that extracts spatial and semantic multi-scale representations through guided contextual feature. This approach allows fine-grained features to refine deeper layers, capturing discriminative high-resolution features while filtering out redundant information. Specifically, we introduce a cross-stage subtraction module (CSM), which consists of three sub-modules: 1) a Short Path Unit, focusing on capturing complementary adjacent information; 2) Medium Path Unit for effective middle-stages features aggregation; and 3) Long Path Unit for redundant information masking and long-range context modeling. Additionally, we propose the Semantic Guided Context Reasoning (SGCR) module to reason and model contextual relations between different subtraction units. CSNet demonstrates consistent performance gains across various semantic segmentation datasets. Our model, CSNet-M, achieves 82.2% mIoU on the Camvid dataset, while CSNet-S and CSNet-M attain 79.6% and 80.5% mIoU accuracy, respectively, on the Cityscapes dataset. These results show that the proposed CSNet has the potential for enhancing real-time semantic segmentation in autonomous driving applications, offering improved accuracy and efficiency in diverse urban scenarios. The source code for this work will be published athttps://github.com/mohamedac29/CSNet.",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Changjun Zhou"
+   },
+   {
+    "name": "Donglin Zhu"
+   },
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Amina Benabid"
+   },
+   {
+    "name": "Ali Hussain Khan"
+   },
+   {
+    "name": "Atif Mehmood"
+   },
+   {
+    "name": "Jun Zhang"
+   },
+   {
+    "name": "Hu Jin"
+   },
+   {
+    "name": "Sang-Woon Jeon"
+   }
+  ],
+  "venue": "IEEE Transactions on Intelligent Transportation Systems",
+  "year": 2024
+ },
+ "10.1109/TITS.2025.3569621": {
+  "title": "Multi-Scale Generative Transformer-Based Primal-Dual PPO Framework for AAV-Aided Intelligent Transportation Networks",
+  "abstract": "Intelligent transportation networks are increasingly integrating autonomous aerial vehicles (AAVs) to enable services essential for modernizing industries like transportation, logistics, and search and rescue. A significant beneficiary is the Internet of Connected Vehicles (IoCVs), where AAVs play a transformative role in supporting next-generation cellular networks. This paper addresses the challenge of minimizing the cost of delivering content to vehicles on road segments with congested traffic or insufficient infrastructure. Vehicles entering these segments request content from a AAV-hosted library that updates dynamically based on item popularity. Each vehicle submits a request, requiring the AAV to compute an optimal trajectory to maximize operational utility. Given the AAV’s limited energy, we aim to develop an energy-efficient solution. The problem is framed as a joint optimization of caching decisions, AAV trajectory planning, and radio resource allocation, formulated as a mixed integer non-linear programming (MINLP) problem. The environment’s complexity, with random vehicle arrivals and fluctuating content, makes traditional optimization techniques inadequate. To address this, we reformulate the problem as a constrained Markov decision process (CMDP) and employ a primal-dual proximal policy optimization (PPO) algorithm, enhanced by a multi-scale generative transformer (MGFormer) for improved speed and accuracy over traditional deep neural networks (DNNs). Simulation results demonstrate that the proposed framework reduces service costs by up to 30% and achieves robust performance even under high-density traffic and Doppler shifts, validating its superiority over traditional Primal-dual PPO.",
+  "authors": [
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Tahir Kamal"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Abdullah S. Alshahrani"
+   },
+   {
+    "name": "Saeed Hamood Alsamhi"
+   },
+   {
+    "name": "Ahmed Aziz"
+   }
+  ],
+  "venue": "IEEE Transactions on Intelligent Transportation Systems",
+  "year": 2025
+ },
+ "10.1109/TVT.2023.3255309": {
+  "title": "Intelligent and Robust UAV-Aided Multiuser RIS Communication Technique With Jittering UAV and Imperfect Hardware Constraints",
+  "abstract": "In this paper, we investigate unmanned aerial vehicle (UAV)-aided multiuser reconfigurable intelligent surface (RIS) communication for next generation communication networks. We aim to jointly optimize the active beamforming, passive beamforming, and UAV trajectory jointly to minimize power consumption in presence of UAV jitters and imperfect hardware constraints. We decouple the formulated nonconvex problem into three subproblems. For active beamforming subproblem, we linearize and approximate the constraints using S-procedure and general sign-definitiveness technique. Then, we again apply S-procedure and convex-concave technique to handle the passive beamforming. For UAV trajectory subproblem, we apply first-Taylor expansion to transform the problem into a tractable form. On the highlights of the proposed solution, we design a hybrid semi-unfolding deep neural network (HSUDNN) to mitigate the constraints during the channel state information gain for RIS and UAV links in real-time. Using our proposed active beamforming solution and the optimality conditions, we design the unfolding-based sub neural network. Moreover, we design inception-like multi-kernel convolutional long short-term memory (IL-MK-CLSTM) sub networks to handle the UAV trajectory and passive beamforming. IL-MK-CLSTM provides spatiotemporal connection which helps in overcoming vanishing gradient problem and provides multi-step prediction. The proposed HSUDNN achieves 99.24% accuracy which demonstrates its superior performance in comparison to the existing state-of-the-art techniques in literature.",
+  "authors": [
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Xiaoyu Wan"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Mohammed Saleh Ali Muthanna"
+   },
+   {
+    "name": "Ammar Muthanna"
+   },
+   {
+    "name": "Neeraj Kumar"
+   },
+   {
+    "name": "Mohsen Guizani"
+   }
+  ],
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "year": 2023
+ },
+ "10.1109/TVT.2026.3662199": {
+  "title": "A Unified Generative Framework for Channel Prediction in Coexisting Terrestrial and Non-Terrestrial Networks",
+  "abstract": "Non-terrestrial networks (NTNs) are envisioned as integral components of sixth-generation (6G) wireless systems, complementing terrestrial networks by extending coverage and enabling ubiquitous connectivity. Owing to spectrum scarcity and interoperability challenges, there is a strong motivation for terrestrial and satellite links to coexist within shared frequency bands. In this context, this paper considers a satellite network serving Earth Stations in Motion (ESIMs) equipped with multi-antenna terminals, where accurate channel state information (CSI) prediction is essential for beamforming and interference management. Conventional pilot-based channel estimation is hindered by high mobility, long propagation delay, and terrestrial interference. To overcome these limitations, we propose a unified enhanced diffusion-based solution generator (Uni-DiffSG) framework for real-time channel prediction at ESIM terminals. Uni-DiffSG integrates a discriminative preprocessor (DP) for dimensionality reduction, dynamic noise scaling (DNS), and multi-modal distribution learning (MMDL) within a reinforcement learning (RL)-guided generative diffusion process. The framework achieves high prediction accuracy with a compact 10 MB model and verified inference latency below 10 ms on embedded hardware, meeting frame-level real-time constraints of Ka-band LEO–ESIM links. Extensive numerical results confirm that Uni-DiffSG significantly outperforms existing learning-based and diffusion-based approaches in convergence speed, computational efficiency, and prediction robustness.",
+  "authors": [
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Mostafa Samy"
+   },
+   {
+    "name": "Eva Lagunas"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Symeon Chatzinotas"
+   },
+   {
+    "name": "Björn Ottersten"
+   }
+  ],
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "year": 2026
+ },
+ "10.1109/TCE.2026.3687145": {
+  "title": "Quantum-Enhanced Multi-RIS-Empowered Consumer Electronics mmWave IoT NOMA Networks",
+  "abstract": "This study focuses on sum rate maximization in consumer electronics millimeter-wave (mmWave) internet of things (IoT) networks employing non-orthogonal multiple access and assisted by multiple reconfigurable intelligent surfaces. In such networks, resource-constrained edge IoT devices often face challenges related to limited computational capability, dynamic channel conditions, and inefficient resource allocation. To address these limitations, we formulate a sum rate maximization problem and decompose it into two subproblems. First, a device grouping and scheduling subproblem is tackled using a graph-based quantum k-means (Q-means) clustering algorithm, which offers improved scalability and efficiency in managing dense and heterogeneous device deployments. Second, the combiner design and RIS phase-shift optimization subproblem is solved via a hybrid quantum-classical approach with a variational quantum algorithm, enabling efficient exploration of the high-dimensional solution space. By reflecting practical low-resolution RIS hardware and limited on-device processing typical of consumer-grade mmWave IoT electronics, the proposed framework enhances connectivity, throughput, and energy efficiency for enduser devices such as smart wearables, home gateways, and extended reality terminals. Simulation results demonstrate that the proposed quantum-assisted framework significantly outperforms conventional techniques, highlighting the promising role of quantum computing in enhancing intelligent consumer IoT communications for 6G mmWave networks.",
+  "authors": [
+   {
+    "name": "Elhadj Moustapha Diallo"
+   },
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Mohammad Ali A. Hammoudeh"
+   },
+   {
+    "name": "Mohammed Saleh Ali Muthanna"
+   },
+   {
+    "name": "Ammar Muthanna"
+   }
+  ],
+  "venue": "IEEE Transactions on Consumer Electronics",
+  "year": 2026
+ },
+ "10.1109/LCOMM.2025.3600872": {
+  "title": "Discrete Softmax Policy Gradient for Statistical QoS Provisioning in RIS-Aided Holographic MIMO Networks",
+  "abstract": "In this work, we investigate statistical quality-of-service (QoS) provisioning in a downlink reconfigurable intelligent surface (RIS)-aided holographic multiple-input multiple-output (MIMO) network. Holographic MIMO, enabled by nearly continuous aperture surfaces, offers fine-grained beamforming capabilities that can be leveraged for delay-sensitive and reliable communication. We aim to optimize discrete configurations of base station precoding, RIS phase shifts, and user-side combiners to meet statistical delay and reliability constraints. To this end, we propose a novel discrete softmax policy gradient (DSPG) framework that learns discrete control policies under effective capacity-based statistical QoS constraints. To enhance policy expressiveness and decision quality in large discrete action spaces, we integrate a generative diffusion model (GDM) into the agent architecture, enabling efficient sampling of high-quality configurations. Simulation results demonstrate that the proposed GDM-based DSPG significantly outperforms existing baselines, particularly under stringent latency and reliability requirements, making it a strong candidate for next-generation intelligent wireless systems.",
+  "authors": [
+   {
+    "name": "Mohamed Amine Ouamri"
+   },
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Elhadj Moustapha Diallo"
+   },
+   {
+    "name": "Xingwang Li"
+   }
+  ],
+  "venue": "IEEE Communications Letters",
+  "year": 2025
+ },
+ "10.1109/LGRS.2025.3558423": {
+  "title": "VDXNet: A Novel Lightweight Deep Learning Model for Vehicle Detection With Aerial Images",
+  "abstract": "In intelligent transportation systems (ITS), real-time vehicle detection based on aerial images is crucial for effective traffic monitoring and decision-making. However, detecting small vehicles with varying orientations in complex backgrounds remains technically challenging, as existing models often struggle to balance the requirements of detection accuracy and computational efficiency. In this letter, we introduce the Vehicle Detection eXtended Network (VDXNet), a lightweight model that is capable of achieving high detection performance while minimizing computational complexity. VDXNet incorporates the novel Residual Cross Depth Fusion (RxDF) module to enhance feature extraction in the backbone. Furthermore, it employs newly proposed Lightweight Feature Pyramid Pooling (LiteFPP) and Channel Reduction downsampling (CRDown) modules to support multi-scale detection and spatial dimensionality reduction. These innovations streamline the model’s neck, reducing complexity while ensuring accurate detection of vehicles across diverse scales, angles, and backgrounds. Evaluations on the UCAS-AOD, VEDAI, UAV-ROD, and UAVDT datasets demonstrate that VDXNet achieves substantial reductions in model complexity, with 1.608M parameters (a decrease of 37.72%) and 5.9 GFLOPs (a decrease of 6.35%) compared to the YOLO11n model. Despite these efficiency gains, VDXNet also improves mAP by 0.52%, achieving 96.3% mAP on the UCAS AOD dataset.",
+  "authors": [
+   {
+    "name": "Ali Hussain Khan"
+   },
+   {
+    "name": "Somaiya Khan"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Izhar Ahmed Khan"
+   },
+   {
+    "name": "Hai Deng"
+   },
+   {
+    "name": "Mohammed Alsuhaibani"
+   }
+  ],
+  "venue": "IEEE Geoscience and Remote Sensing Letters",
+  "year": 2025
+ },
+ "10.1007/s44443-026-01107-5": {
+  "title": "TSPFusion: Tri-stream and prototype network for learning detail-semantic fusion in medical image segmentation",
+  "abstract": "Multi-scale feature fusion is a cornerstone of encoder-decoder architectures in medical image segmentation, yet effectively integrating representations across stages remains a significant challenge due to the inherent semantic–spatial gap. Deep features encode abstract semantic context but lack spatial precision, whereas early-stage features preserve fine-grained details but suffer from limited semantic discriminability. Existing fusion mechanisms, which often rely on symmetric aggregation or simple skip connections, fail to explicitly model the semantic-to-spatial guidance necessary for precise alignment. To address this, we propose a Tri-stream Prototype Fusion Network (TSPFusion) that introduces three key innovations: (i) a tri-stream interaction paradigm replacing symmetric skip connections with directional fusion among semantic, spatial, and decoder-propagated streams at each decoding stage; (ii) a Global Prototype Bank (GPB) that captures dataset-level anatomical regularities via attention-based retrieval and gated EMA updates, providing persistent semantic priors across images; and (iii) a Detail–Semantic Feature Aligner (DSFA) that performs semantic-guided refinement of spatial features prior to fusion, preventing feature interference from direct concatenation. Additionally, an Adaptive Pyramid Context Decoder module aggregates multi-scale information with resolution-aware dynamic pooling, and a Gradient-Gated Spatial Attention head enforces boundary-sensitive structural consistency. Extensive experiments on four medical imaging benchmarks (CT and Ultrasound) demonstrate that TSPFusion achieves state-of-the-art performance 97.82±0.85% DSC on COVID19 lung CT, 81.76% DSC on COVID19-Seg, and 88.16% mDice on cross-dataset BUSI $$\\rightarrow $$ → STU, while maintaining a compact 5.92M parameter footprint.",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Qianfa Yuan"
+   },
+   {
+    "name": "Zhizhong Xu"
+   },
+   {
+    "name": "Chunling Ma"
+   },
+   {
+    "name": "Tu Shun"
+   },
+   {
+    "name": "Haiyan Lyu"
+   },
+   {
+    "name": "Chen Binbin"
+   },
+   {
+    "name": "Lei Shi"
+   },
+   {
+    "name": "Chenxi Huang"
+   },
+   {
+    "name": "Zhiyuan Huang"
+   }
+  ],
+  "venue": "Journal of King Saud University - Computer and Information Sciences",
+  "year": 2026
+ },
+ "10.1016/j.engappai.2025.113701": {
+  "title": "Spatial Frequency Guidance Network for real-time lung computed tomography image segmentation",
+  "abstract": "",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "JiaZhou Xiao"
+   },
+   {
+    "name": "Bo Liu"
+   },
+   {
+    "name": "Xu Li"
+   },
+   {
+    "name": "Chenxi Huang"
+   },
+   {
+    "name": "Jinbao Xie"
+   },
+   {
+    "name": "Minglian Qiu"
+   }
+  ],
+  "venue": "Engineering Applications of Artificial Intelligence",
+  "year": 2026
+ },
+ "10.1016/j.engappai.2025.112471": {
+  "title": "Real-time medical image segmentation via attentive atrous pyramid network",
+  "abstract": "",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Sifang Chen"
+   },
+   {
+    "name": "Chenxi Huang"
+   }
+  ],
+  "venue": "Engineering Applications of Artificial Intelligence",
+  "year": 2025
+ },
+ "10.1016/j.aei.2025.103262": {
+  "title": "Advancing road safety: A lightweight feature fusion model for robust road crack segmentation",
+  "abstract": "",
+  "authors": [
+   {
+    "name": "Ali Hussain Khan"
+   },
+   {
+    "name": "Somaiya Khan"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Hai Deng"
+   }
+  ],
+  "venue": "Advanced Engineering Informatics",
+  "year": 2025
+ },
+ "10.1016/j.jksuci.2024.102226": {
+  "title": "Real-time semantic segmentation for autonomous driving: A review of CNNs, Transformers, and Beyond",
+  "abstract": "Real-time semantic segmentation is a crucial component of autonomous driving systems, where accurate and efficient scene interpretation is essential to ensure both safety and operational reliability. This review provides an in-depth analysis of state-of-the-art approaches in real-time semantic segmentation, with a particular focus on Convolutional Neural Networks (CNNs), Transformers, and hybrid models. We systematically evaluate these methods and benchmark their performance in terms of frames per second (FPS), memory consumption, and CPU runtime. Our analysis encompasses a wide range of architectures, highlighting their novel features and the inherent trade-offs between accuracy and computational efficiency. Additionally, we identify emerging trends, and propose future directions to advance the field. This work aims to serve as a valuable resource for both researchers and practitioners in autonomous driving, providing a clear roadmap for future developments in real-time semantic segmentation. More resources and updates can be found at our GitHub repository: https://github.com/mohamedac29/Real-time-Semantic-Segmentation-Survey",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Changjun Zhou"
+   },
+   {
+    "name": "Ali Hussain Khan"
+   },
+   {
+    "name": "Amina Benabid"
+   },
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Atif Mehmood"
+   },
+   {
+    "name": "Naftaly Muriuki Wambugu"
+   }
+  ],
+  "venue": "Journal of King Saud University - Computer and Information Sciences",
+  "year": 2024
+ },
+ "10.1016/j.eswa.2024.126208": {
+  "title": "Deep learning-based smoker classification and detection: An overview and evaluation",
+  "abstract": "",
+  "authors": [
+   {
+    "name": "Ali Hussain Khan"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Somaiya Khan"
+   },
+   {
+    "name": "Hai Deng"
+   }
+  ],
+  "venue": "Expert Systems with Applications",
+  "year": 2024
+ },
+ "10.1016/j.eswa.2024.124610": {
+  "title": "P2AT: Pyramid pooling axial transformer for real-time semantic segmentation",
+  "abstract": "Recently, Transformer-based models have achieved promising results in various vision tasks, due to their ability to model long-range dependencies. However, transformers are computationally expensive, which limits their applications in real-time tasks such as autonomous driving. In addition, an efficient local and global feature selection and fusion are vital for accurate dense prediction, especially driving scene understanding tasks. In this paper, we propose a real-time semantic segmentation architecture named Pyramid Pooling Axial Transformer (P2AT). The proposed P2AT takes a coarse feature from the CNN encoder to produce scale-aware contextual features, which are then combined with the multi-level feature aggregation scheme to produce enhanced contextual features. Specifically, we introduce a pyramid pooling axial transformer to capture intricate spatial and channel dependencies, leading to improved performance on semantic segmentation. Then, we design a Bidirectional Fusion module (BiF) to combine semantic information at different levels. Meanwhile, a Global Context Enhancer is introduced to compensate for the inadequacy of concatenating different semantic levels. Finally, a decoder block is proposed to help maintain a larger receptive field. We evaluate P2AT variants on three challenging scene-understanding datasets. In particular, our P2AT variants achieve state-of-art results on the Camvid dataset 80.5%, 81.0%, 81.1% for P2AT-S, P2ATM, and P2AT-L, respectively. Furthermore, our experiment on Cityscapes and Pascal VOC 2012 have demonstrated the efficiency of the proposed architecture, with results showing that P2AT-M, achieves 78.7% on Cityscapes. The source code will be available at",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Changjun Zhou"
+   },
+   {
+    "name": "Amina Benabid"
+   },
+   {
+    "name": "Abuzar B. M. Adam"
+   }
+  ],
+  "venue": "Expert Systems with Applications",
+  "year": 2024,
+  "arxiv_title": "P2AT: Pyramid Pooling Axial Transformer for Real-time Semantic Segmentation"
+ },
+ "10.1016/j.eswa.2021.115090": {
+  "title": "DSANet: Dilated spatial attention for real-time semantic segmentation in urban street scenes",
+  "abstract": "",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Chenxi Huang"
+   },
+   {
+    "name": "Chenhui Yang"
+   },
+   {
+    "name": "Tewodros Legesse Munea"
+   }
+  ],
+  "venue": "Expert Systems with Applications",
+  "year": 2021,
+  "rejected_match": "Long-range and short-range temporal modeling are two complem"
+ },
+ "10.1016/j.cviu.2022.103509": {
+  "title": "SimpleCut: A simple and strong 2D model for multi-person pose estimation",
+  "abstract": "",
+  "authors": [
+   {
+    "name": "Tewodros Legesse Munea"
+   },
+   {
+    "name": "Chenhui Yang"
+   },
+   {
+    "name": "Chenxi Huang"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Qingkai Zhen"
+   }
+  ],
+  "venue": "Computer Vision and Image Understanding",
+  "year": 2022
+ },
+ "10.3390/s21134323": {
+  "title": "Real-Time Human Recognition at Night via Integrated Face and Gait Recognition Technologies",
+  "abstract": "Human recognition technology is a task that determines the people existing in images with the purpose of identifying them. However, automatic human recognition at night is still a challenge because of its need to align requirements with a high accuracy rate and speed. This article aims to design a novel approach that applies integrated face and gait analyses to enhance the performance of real-time human recognition in TIR images at night under various walking conditions. Therefore, a new network is proposed to improve the YOLOv3 model by fusing face and gait classifiers to identify individuals automatically. This network optimizes the TIR images, provides more accurate features (face, gait, and body segment) of the person, and possesses it through the PDM-Net to detect the person class; then, PRM-Net classifies the images for human recognition. The proposed methodology uses accurate features to form the face and gait signatures by applying the YOLO-face algorithm and YOLO algorithm. This approach was pre-trained on three night (DHU Night, FLIR, and KAIST) databases to simulate realistic conditions during the surveillance-protecting areas. The experimental results determined that the proposed method is superior to other results-related methods in the same night databases in accuracy and detection time.",
+  "authors": [
+   {
+    "name": "Samah A. F. Manssor"
+   },
+   {
+    "name": "Shaoyuan Sun"
+   },
+   {
+    "name": "Mohammed A. M. Elhassan"
+   }
+  ],
+  "venue": "Sensors",
+  "year": 2021
+ },
+ "10.1155/2021/5563875": {
+  "title": "PPANet: Point‐Wise Pyramid Attention Network for Semantic Segmentation",
+  "abstract": "In recent years, convolutional neural networks (CNNs) have been at the centre of the advances and progress of advanced driver assistance systems and autonomous driving. This paper presents a point‐wise pyramid attention network, namely, PPANet, which employs an encoder‐decoder approach for semantic segmentation. Specifically, the encoder adopts a novel squeeze nonbottleneck module as a base module to extract feature representations, where squeeze and expansion are utilized to obtain high segmentation accuracy. An upsampling module is designed to work as a decoder; its purpose is to recover the lost pixel‐wise representations from the encoding part. The middle part consists of two parts point‐wise pyramid attention (PPA) module and an attention‐like module connected in parallel. The PPA module is proposed to utilize contextual information effectively. Furthermore, we developed a combined loss function from dice loss and binary cross‐entropy to improve accuracy and get faster training convergence in KITTI road segmentation. The paper conducted the training and testing experiments on KITTI road segmentation and Camvid datasets, and the evaluation results show that the proposed method proved its effectiveness in road semantic segmentation.",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "YuXuan Chen"
+   },
+   {
+    "name": "Yunyi Chen"
+   },
+   {
+    "name": "Chenxi Huang"
+   },
+   {
+    "name": "Jane Y. Yang"
+   },
+   {
+    "name": "Xingcong Yao"
+   },
+   {
+    "name": "Chenhui Yang"
+   },
+   {
+    "name": "Yinuo Cheng"
+   }
+  ],
+  "venue": "Wireless Communications and Mobile Computing",
+  "year": 2021
+ },
+ "10.48550/arXiv.2204.01278": {
+  "title": "Technical Report on Subspace Pyramid Fusion Network for Semantic Segmentation",
+  "abstract": "The following is a technical report to test the validity of the proposed Subspace Pyramid Fusion Module (SPFM) to capture multi-scale feature representations, which is more useful for semantic segmentation. In this investigation, we have proposed the Efficient Shuffle Attention Module(ESAM) to reconstruct the skip-connections paths by fusing multi-level global context features. Experimental results on two well-known semantic segmentation datasets, including Camvid and Cityscapes, show the effectiveness of our proposed method.",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Chenhui Yang"
+   },
+   {
+    "name": "Chenxi Huang"
+   },
+   {
+    "name": "Tewodros Legesse Munea"
+   }
+  ],
+  "venue": "arXiv",
+  "year": 2022
+ },
+ "10.48550/arXiv.2206.07298": {
+  "title": "S$^2$-FPN: Scale-ware Strip Attention Guided Feature Pyramid Network for Real-time Semantic Segmentation",
+  "abstract": "Modern high-performance semantic segmentation methods employ a heavy backbone and dilated convolution to extract the relevant feature. Although extracting features with both contextual and semantic information is critical for the segmentation tasks, it brings a memory footprint and high computation cost for real-time applications. This paper presents a new model to achieve a trade-off between accuracy/speed for real-time road scene semantic segmentation. Specifically, we proposed a lightweight model named Scale-aware Strip Attention Guided Feature Pyramid Network (S$^2$-FPN). Our network consists of three main modules: Attention Pyramid Fusion (APF) module, Scale-aware Strip Attention Module (SSAM), and Global Feature Upsample (GFU) module. APF adopts an attention mechanisms to learn discriminative multi-scale features and help close the semantic gap between different levels. APF uses the scale-aware attention to encode global context with vertical stripping operation and models the long-range dependencies, which helps relate pixels with similar semantic label. In addition, APF employs channel-wise reweighting block (CRB) to emphasize the channel features. Finally, the decoder of S$^2$-FPN then adopts GFU, which is used to fuse features from APF and the encoder. Extensive experiments have been conducted on two challenging semantic segmentation benchmarks, which demonstrate that our approach achieves better accuracy/speed trade-off with different model settings. The proposed models have achieved a results of 76.2\\%mIoU/87.3FPS, 77.4\\%mIoU/67FPS, and 77.8\\%mIoU/30.5FPS on Cityscapes dataset, and 69.6\\%mIoU,71.0\\% mIoU, and 74.2\\% mIoU on Camvid dataset. The code for this work will be made available at \\url{https://github.com/mohamedac29/S2-FPN",
+  "authors": [
+   {
+    "name": "Mohammed A. M. Elhassan"
+   },
+   {
+    "name": "Chenhui Yang"
+   },
+   {
+    "name": "Chenxi Huang"
+   },
+   {
+    "name": "Tewodros Legesse Munea"
+   },
+   {
+    "name": "Xin Hong"
+   },
+   {
+    "name": "Abuzar B. M. Adam"
+   },
+   {
+    "name": "Amina Benabid"
+   }
+  ],
+  "venue": "arXiv",
+  "year": 2022
+ }
+}
