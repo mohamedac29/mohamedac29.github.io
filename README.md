@@ -1,51 +1,10 @@
 # mohamedac29.github.io
 
-Personal academic site for **Mohammed A. M. Elhassan** — postdoctoral fellow,
-Zhejiang Normal University.
+Personal academic site for **Mohammed A. M. Elhassan** — Researcher,
+Xiamen XianYue Hospital.
 
-Plain HTML and CSS. No build step, no Jekyll, no dependencies. Upload the files and
-GitHub Pages serves them as they are.
 
-```
-index.html          home: research statement, about, research areas, selected papers,
-                    news feed, open-source models, contact
-publications.html   all 20 papers: year filter, full author lists, expandable abstracts,
-                    DOI / code / BibTeX links
-cv.html             education, appointments, publications, software, skills
-404.html            not-found page
-css/style.css       all styling (light + dark mode + print)
-js/main.js          mobile menu, year filter, abstract toggles, copy-BibTeX, news expander
-assets/             favicon, social card, cv.pdf, portrait
-assets/figures/     one teaser figure per paper (csnet, p2at, sfgnet, tspfusion)
-sitemap.xml         keep in sync if you add pages
-robots.txt
-.nojekyll           tells GitHub Pages to serve files as-is
-```
 
----
-
-## Before you publish: three things to fill in
-
-1. **Email** — the site uses the placeholder `mohammed.elhassan@example.com`.
-   Search and replace it across `index.html`, `publications.html`, `cv.html`,
-   `404.html` (and the JSON-LD block in each `<head>`).
-
-2. **Portrait** — `assets/profile.jpg` (640 × 800) is already in place, cropped from
-   `assets/Mohammed.png`. The backdrop was recoloured from bright red to a deep burgundy
-   so it sits with the site palette; the untouched original is still in `assets/`, so
-   swap it back in if you prefer the red. Missing file = monogram fallback, never broken.
-
-3. **CV dates** — `cv.html` shows `Current` for the postdoc and no date for the Ph.D.
-   Add the years the way `2015` and `2012` are written
-   (`<div class="entry__when">2021–2025</div>`).
-
-`assets/cv.pdf` was generated from `cv.html` by printing the page. Regenerate it with:
-
-```bash
-chrome --headless --no-pdf-header-footer --print-to-pdf=assets/cv.pdf http://localhost:8000/cv.html
-```
-
----
 
 ## Publishing
 
@@ -62,7 +21,7 @@ Your repository still holds the Academic Pages Jekyll template. Replace it:
 3. Commit. Pages redeploys in about a minute at https://mohamedac29.github.io/.
 
 ## Preview locally
- 
+
 ```bash
 python -m http.server 8000
 # then open http://localhost:8000
@@ -82,8 +41,7 @@ python -m http.server 8000
 - **Add a paper**: copy an `<article class="pub" data-pub-year="2026">` block in
   `publications.html` (and in `index.html` if it belongs under *Selected*). Update the
   title, authors, venue, month/year and DOI. Add
-  `<button class="chip-link" type="button" data-toggle="abs-20" aria-expanded="false"
-  aria-controls="abs-20"><span>Abstract</span></button>` plus a matching
+  `<button class="chip-link" type="button" data-toggle="abs-20" aria-expanded="false" aria-controls="abs-20"><span>Abstract</span></button>` plus a matching
   `<div class="pub__abstract" id="abs-20" hidden>` to give it an expandable abstract.
   The `data-bib` attribute holds the BibTeX that the copy button writes to the
   clipboard — keep it on one line, with `\n` where line breaks belong.
